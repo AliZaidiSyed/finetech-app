@@ -12,7 +12,6 @@
 ![Supabase](https://img.shields.io/badge/Supabase-Storage_%26_Edge_Functions-3ECF8E?logo=supabase&logoColor=white)
 ![Dio](https://img.shields.io/badge/Dio-REST_API_Integration-2563EB)
 
-
 </div>
 
 Paymate is a Flutter digital banking application for managing virtual funds, transferring money, making QR payments, managing virtual debit cards, and tracking financial activities. It uses Firebase for authentication and data management, Supabase Edge Functions for backend operations, BLoC and Cubit for state management, and GetIt for dependency injection.
@@ -26,7 +25,6 @@ The following screenshots show the main Paymate features, from authentication an
 <div align="center">
 
 <img width="1992" height="3042" alt="Paymate_GitHub_Collection_QR_Visible" src="https://github.com/user-attachments/assets/00932091-4ec9-4590-9512-779818a4e152" />
-
 
 </div>
 
@@ -334,10 +332,6 @@ The application uses **Dio** for communication between the Flutter frontend and 
 
 ---
 
-
-
-
-
 ## 📦 Dependencies
 
 These libraries are used in the application. See `pubspec.yaml` for the installed package versions.
@@ -380,8 +374,32 @@ The application uses a custom **Gradient Aurora** design with Flutter Material D
 - Balance visibility controls.
 - Responsive layouts for different Android screen sizes.
 
+---
 
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/AliZaidiSyed/finetech-app.git
+cd finetech-app
 ```
+
+### 2. Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 3. Run the Application
+
+```bash
+flutter run
+```
+
+> Firebase and Supabase services must be correctly configured and active for backend-dependent features to work.
+
+---
 
 ## 👨‍💻 Developer
 
