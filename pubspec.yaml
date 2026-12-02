@@ -1,0 +1,52 @@
+name: finetech_app
+description: "Paymate - A digital banking application for virtual funds."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  equatable: ^3.0.0
+  get_it: ^9.3.0
+  firebase_core: ^5.1.0
+  firebase_auth: ^7.0.1
+  cloud_firestore: ^7.1.0
+  supabase_flutter: ^2.18.3
+  dio: ^5.11.1
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  uuid: ^4.6.0
+  flutter_secure_storage: ^11.2.0
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  url_launcher: ^6.3.3
+  image: ^4.13.1
+  shared_preferences: ^2.5.6
+  fl_chart: 1.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/paymate_logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/paymate_logo.png
