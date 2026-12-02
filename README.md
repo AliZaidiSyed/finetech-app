@@ -11,7 +11,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-Storage_%26_Edge_Functions-3ECF8E?logo=supabase&logoColor=white)
 ![Dio](https://img.shields.io/badge/Dio-REST_API_Integration-2563EB)
 ![SharedPreferences](https://img.shields.io/badge/SharedPreferences-Local_Storage-607D8B)
-![QR Payments](https://img.shields.io/badge/Payments-QR_Code-00897B)
+
 
 </div>
 
