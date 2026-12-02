@@ -10,10 +10,8 @@
 ![BLoC](https://img.shields.io/badge/BLoC%20%2F%20Cubit-State_Management-6750A4)
 ![Firebase](https://img.shields.io/badge/Firebase-Authentication_%26_Firestore-FFCA28?logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-Storage_%26_Edge_Functions-3ECF8E?logo=supabase&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Backend_Development-3178C6?logo=typescript&logoColor=white)
 ![Dio](https://img.shields.io/badge/Dio-REST_API_Integration-2563EB)
-![GetIt](https://img.shields.io/badge/GetIt-Dependency_Injection-8B5CF6)
-![FL Chart](https://img.shields.io/badge/FL_Chart-Financial_Analytics-14B8A6)
+
 
 </div>
 
@@ -384,33 +382,6 @@ The application uses a custom **Gradient Aurora** design with Flutter Material D
 
 
 ```
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd finetech_app
-```
-
-### 2. Install Dependencies
-
-```bash
-flutter pub get
-```
-
-
-
-### 4. Run the Application
-
-```bash
-flutter run
-```
-
----
 
 ## 👨‍💻 Developer
 
