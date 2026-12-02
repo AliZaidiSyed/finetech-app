@@ -4,13 +4,14 @@
 ### A Digital Banking and Financial Management Application Built with Flutter
 
 ## 🛠️ Tech Stack
-
 ![Flutter](https://img.shields.io/badge/Flutter-Mobile_Development-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-Programming_Language-0175C2?logo=dart&logoColor=white)
 ![BLoC](https://img.shields.io/badge/BLoC%20%2F%20Cubit-State_Management-6750A4)
 ![Firebase](https://img.shields.io/badge/Firebase-Authentication_%26_Firestore-FFCA28?logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-Storage_%26_Edge_Functions-3ECF8E?logo=supabase&logoColor=white)
 ![Dio](https://img.shields.io/badge/Dio-REST_API_Integration-2563EB)
+![SharedPreferences](https://img.shields.io/badge/SharedPreferences-Local_Storage-607D8B)
+![QR Payments](https://img.shields.io/badge/Payments-QR_Code-00897B)
 
 </div>
 
